@@ -1,0 +1,47 @@
+.dashboard {
+
+    max-width: 1400px;
+
+    margin: auto;
+
+    padding: 40px;
+
+}
+
+
+.dashboard h1 {
+
+    margin-bottom: 30px;
+
+}
+
+
+.dashboard-grid {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 25px;
+
+    align-items: start;
+
+}
+
+
+.full-width {
+
+    grid-column: 1 / -1;
+
+}
+
+
+@media(max-width: 900px) {
+
+    .dashboard-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
